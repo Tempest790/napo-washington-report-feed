@@ -7,7 +7,15 @@
     <link>https://www.napo.org/washington-report</link>
     <atom:link href="https://tempest790.github.io/napo-washington-report-feed/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest Washington Report entries from NAPO (title + date + link).</description>
-    <lastBuildDate>Tue, 08 Dec 2026 23:01:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:19:18 +0000</lastBuildDate>
+    <item>
+      <title>NAPO Victory! House Passes PSOB Expansion Act</title>
+      <link>https://www.napo.org/news/napo-victory-house-passes-psob-expansion-act</link>
+      <guid isPermaLink="true">https://www.napo.org/news/napo-victory-house-passes-psob-expansion-act</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[December 08, 2026<br/><p><a href="https://www.napo.org/news/napo-victory-house-passes-psob-expansion-act">Open the full article on NAPO</a></p>]]></description>
+      <content:encoded><![CDATA[<p><a href="https://www.napo.org/news/napo-victory-house-passes-psob-expansion-act">Open the full article on NAPO</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>Monitor Accountability Act; PSOB Expansion Act; House ALPR Hearing; Year-End Legislative Push; NAPO in the News; NLEOMF Bill; JMHCP Reauthorization</title>
       <link>https://www.napo.org/news/monitor-accountability-act-psob-expansion-act-house-alpr-hearing-year-end-legislative-push-napo-in-the-news-nleomf-bill-jmhcp-reauthorization</link>
@@ -63,14 +71,6 @@
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
       <description><![CDATA[September 18, 2026<br/><p><a href="https://www.napo.org/news/joint-law-enforcement-alpr-principles-prison-staff-safety-enhancement-act-combatting-xylazine-doj-law-enforcement-meeting-fbi-lepec-meeting-guard-act-emt-act-national-blue-alert-house-action">Open the full article on NAPO</a></p>]]></description>
       <content:encoded><![CDATA[<p><a href="https://www.napo.org/news/joint-law-enforcement-alpr-principles-prison-staff-safety-enhancement-act-combatting-xylazine-doj-law-enforcement-meeting-fbi-lepec-meeting-guard-act-emt-act-national-blue-alert-house-action">Open the full article on NAPO</a></p>]]></content:encoded>
-    </item>
-    <item>
-      <title>NAPO President Mick McHale Marks 25 Years Since the 9/11 Terrorist Attacks</title>
-      <link>https://www.napo.org/news/napo-president-mick-mchale-marks-25-years-since-the-9-11-terrorist-attacks</link>
-      <guid isPermaLink="true">https://www.napo.org/news/napo-president-mick-mchale-marks-25-years-since-the-9-11-terrorist-attacks</guid>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[September 11, 2026<br/><p><a href="https://www.napo.org/news/napo-president-mick-mchale-marks-25-years-since-the-9-11-terrorist-attacks">Open the full article on NAPO</a></p>]]></description>
-      <content:encoded><![CDATA[<p><a href="https://www.napo.org/news/napo-president-mick-mchale-marks-25-years-since-the-9-11-terrorist-attacks">Open the full article on NAPO</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
